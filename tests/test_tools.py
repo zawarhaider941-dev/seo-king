@@ -138,3 +138,18 @@ class CliHelp(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class ExpertStack(unittest.TestCase):
+    def test_crawler_fixture(self):
+        mod=load("site_crawler")
+        r=mod.crawl(os.path.join(FIX,"site"))
+        self.assertGreaterEqual(r["pages"],3)
+        self.assertIn("orphan.html",r["orphans"])
+    def test_schema_validator(self):
+        mod=load("schema_validator")
+        r=mod.validate(read("good.html"))
+        self.assertGreaterEqual(r["blocks"],1)
+    def test_expert_stack_grid(self):
+        mod=load("expert_stack")
+        self.assertEqual(mod.local_grid_score([1,2,3])["share_of_local_voice_pct"],100.0)
+        self.assertEqual(mod.expert_registry()["tools_documented"],41)

@@ -122,3 +122,7 @@ awesome-seo lists. Inspiration only; their licenses remain theirs.
 ## Humility rule
 Sabse bara jahil wo ha jo khud ko sabse bara alim samajhta ha.
 This repo is a learning system, not a mastery claim. Skill v0.1 draft. Gates before v1: scenario exams, tool outputs verified on real sites, audit accuracy vs official docs, measured results. SEO King is a goal to earn, not a proven title. Never stop learning loop: observe, verify, decide, ship small, measure, repeat.
+
+## Expert tools reverse engineering
+
+41 expert tools, 11 categories: keyword, content, technical, links, local, rank, analytics, speed, schema, AI search, digital PR. Clean-room methods, implemented modules aur roadmap gaps: [expert-tools-reverse.md](expert-tools-reverse.md)
