@@ -126,3 +126,13 @@ This repo is a learning system, not a mastery claim. Skill v0.1 draft. Gates bef
 ## Expert tools reverse engineering
 
 41 expert tools, 11 categories: keyword, content, technical, links, local, rank, analytics, speed, schema, AI search, digital PR. Clean-room methods, implemented modules aur roadmap gaps: [expert-tools-reverse.md](expert-tools-reverse.md)
+
+## Data honesty rule (v3)
+
+Tool kabhi estimated ya galat data exact number bana kar nahi dega. Har metric teen halaton mein se ek hai:
+
+- **LIVE REAL** — asal source + timestamp. Google/YouTube Suggest, Wikipedia pageviews, Hacker News, GitHub API, PageSpeed Insights, Common Crawl, live site fetch (meta/robots/sitemap), Search Console CSV import (apni site ka asal clicks/impressions/position).
+- **RANGE ESTIMATE** — band + confidence. Volume, KD, CPC, score hamesha range mein, exact kabhi nahi.
+- **NO DATA** — source missing hai to number banaya hi nahi jayega.
+
+Sach: exact search volume, KD aur CPC paid tools ke clickstream panel aur Google Ads data se ate hain. Free mein exact mumkin nahi, jo tool exact free number de woh jhoot hai. Apni site ka asal data Search Console se ayega, CSV import module tayyar hai.
