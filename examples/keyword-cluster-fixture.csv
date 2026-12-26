@@ -1,0 +1,12 @@
+cluster,role,keyword,volume,intent,local,pillar_url_suggestion
+dentist,pillar,dentist near me,5400,commercial,True,/dentist-near-me/
+dentist,spoke,dentist in multan,2400,commercial,True,
+dentist,spoke,best dentist in multan,1300,commercial,True,
+dental,pillar,dental implants price pakistan,1600,transactional,False,/dental-implants-price-pakistan/
+teeth,pillar,teeth whitening cost,990,transactional,True,/teeth-whitening-cost/
+teeth,spoke,teeth whitening multan,590,commercial,True,
+braces,pillar,braces price in multan,1100,transactional,True,/braces-price-in-multan/
+cost,pillar,dental implants cost in multan,880,transactional,True,/dental-implants-cost-in-multan/
+cost,pillar,website design cost pakistan,760,transactional,False,/website-design-cost-pakistan/
+dental,pillar,how long do dental implants last,720,informational,False,/how-long-do-dental-implants-last/
+web,pillar,web designer multan,480,commercial,True,/web-designer-multan/
