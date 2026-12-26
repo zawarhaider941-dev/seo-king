@@ -136,3 +136,9 @@ Tool kabhi estimated ya galat data exact number bana kar nahi dega. Har metric t
 - **NO DATA** — source missing hai to number banaya hi nahi jayega.
 
 Sach: exact search volume, KD aur CPC paid tools ke clickstream panel aur Google Ads data se ate hain. Free mein exact mumkin nahi, jo tool exact free number de woh jhoot hai. Apni site ka asal data Search Console se ayega, CSV import module tayyar hai.
+
+## Site Analyzer + Backlink Analyzer
+
+Site link dalo: monetize hai ya nahi (AdSense/Ezoic/Mediavine/affiliate/Shopify/Woo/Stripe/PayPal/donation signals live fetch), monthly traffic, monthly earning, backlinks aur referral traffic.
+
+Sach: Search Console sirf owner ki verified site ka data deta hai, dusri site ka GSC nahi mil sakta. Apni site GSC CSV + Links export import = LIVE REAL. Dusri site traffic/backlinks/earning = RANGE ESTIMATE, exact kabhi nahi. Exact backlink count Ahrefs index bhi estimate hai, asal referral traffic sirf owner GA4 mein hai.
